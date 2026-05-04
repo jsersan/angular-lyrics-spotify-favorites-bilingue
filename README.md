@@ -28,3 +28,4 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 # angular-lyrics-spotify
 # spotify_favorites
 # angular-lyrics-spotify-favorites-bilingue
+# angular-lyrics-spotify-favorites-bilingue
